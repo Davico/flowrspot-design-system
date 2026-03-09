@@ -1,0 +1,11 @@
+{
+  "color": {
+    "primary": { "value": "#FCA5A5" },
+    "primaryHover": { "value": "#F87171" },
+    "background": { "value": "#F8FAFC" },
+    "surface": { "value": "#FFFFFF" },
+    "textPrimary": { "value": "#111827" },
+    "textSecondary": { "value": "#6B7280" },
+    "border": { "value": "#E5E7EB" }
+  }
+}

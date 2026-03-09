@@ -1,0 +1,28 @@
+{
+  "font": {
+    "heading": {
+      "family": { "value": "Inter" },
+      "size": { "value": "24px" },
+      "weight": { "value": "600" },
+      "lineHeight": { "value": "1.3" }
+    },
+    "subheading": {
+      "family": { "value": "Inter" },
+      "size": { "value": "16px" },
+      "weight": { "value": "400" },
+      "lineHeight": { "value": "1.4" }
+    },
+    "body": {
+      "family": { "value": "Inter" },
+      "size": { "value": "14px" },
+      "weight": { "value": "400" },
+      "lineHeight": { "value": "1.5" }
+    },
+    "button": {
+      "family": { "value": "Inter" },
+      "size": { "value": "14px" },
+      "weight": { "value": "500" },
+      "lineHeight": { "value": "1" }
+    }
+  }
+}
